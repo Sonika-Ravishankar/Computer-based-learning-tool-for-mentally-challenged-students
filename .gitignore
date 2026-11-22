@@ -218,3 +218,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local development files
+.venv312/
+.vscode/
+/Recording (2).m4a
