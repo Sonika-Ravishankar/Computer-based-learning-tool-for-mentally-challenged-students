@@ -1,4 +1,4 @@
-# BrightSteps Learning
+# Ability Learn AI
 
 A responsive React-based computer learning tool for students
 who need a simple and accessible learning environment.
